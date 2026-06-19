@@ -1,0 +1,12 @@
+{
+    "autorun": false,
+    "autorunSequence": "Normal",
+    "autodeleteOnQuit": false,
+    "type": "addin",
+    "author": "Your Name",
+    "description": {
+        "": "Adds a 'Box Maker' command to the SOLID > Create panel that prompts for width, depth, and height and extrudes a box. Example add-in for testing the Fusion 360 API."
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
